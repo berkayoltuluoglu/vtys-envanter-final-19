@@ -14,7 +14,7 @@ quantity_per_parent ihtiyaç, quantity fiziksel stok, reserved_quantity ayrılan
 miktar. Kullanılabilir stok ikisinin farkı."
 
 1:15–2:45 — Beş sorguyu canlı çalıştır
-S1: 20 motor, 2 ayrılmış, 18 kullanılabilir; stoksuz kartlar da listelenir.
+S1: 20 motor, 2 ayrılmış, 18 kullanılabilir; yalnızca stoğu bulunan kartlar listelenir.
 S2: kulüp 148 adet ve 30 metre, Sabit Kanat 7 adet; birimler ayrı gruplanır.
 S3: iki takımda da ikişer üye; üç tablo JOIN, COUNT ve HAVING.
 S4: iki transfer belgesiyle Sabit Kanat'a toplam 7 motor aktarılmıştır.

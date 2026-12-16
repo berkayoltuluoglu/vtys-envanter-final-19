@@ -1,5 +1,11 @@
 {
   "url": "https://github.com/berkayoltuluoglu/vtys-envanter-final-19",
   "visibility": "PUBLIC",
-  "anonymous_access": "pending_verification_after_push"
+  "anonymous_access": "verified",
+  "checked": {
+    "repository": 200,
+    "sql": 200,
+    "app": 200,
+    "report": 200
+  }
 }

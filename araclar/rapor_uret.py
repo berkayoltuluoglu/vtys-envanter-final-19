@@ -310,6 +310,12 @@ expected=[p.text for p in Document(template).paragraphs if p.text.strip()]
 actual=[p.text for p in doc.paragraphs]
 for text in expected[2:]:
  assert text in actual,'Missing template paragraph: '+text[:50]
+# Şablondaki boş cevap alanları dolduruldu; artık sayfa taşıran boş
+# yer tutucu paragraflara gerek yoktur. Kapaktaki özgün boşluk korunur.
+for idx in [8,10,11,13,14,15,21,27,28,29]:
+ p=original[idx]._p
+ if not original[idx].text.strip() and p.getparent() is not None:
+  p.getparent().remove(p)
 footer=doc.sections[0].footer.paragraphs[0]
 footer.alignment=WD_ALIGN_PARAGRAPH.RIGHT
 r=footer.add_run('Grup 19 · 170524010 · ');r.font.size=Pt(8)
