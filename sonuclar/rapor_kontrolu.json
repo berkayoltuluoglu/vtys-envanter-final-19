@@ -1,7 +1,9 @@
 {
-  "pages": 22,
+  "pages": 11,
   "blank_pages": 0,
   "clipped_text_spans": 0,
   "public_repository_link": true,
-  "original_template_questions_preserved": true
+  "original_template_questions_preserved": true,
+  "presentation_slides": 6,
+  "speaker_notes": 6
 }

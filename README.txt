@@ -10,7 +10,8 @@ DOSYALAR
 - gorseller/: uygulamadan alınmış ekran görüntüleri; ER SVG/PDF ve .drawio.
 - sonuclar/: gerçek SQL Server çıktıları, şema, test ve doğrulama kayıtları.
 - kaynaklar/: önceki iki ara rapor ve öğretim elemanının DOCX belgeleri.
-- SUNUM_NOTLARI.txt: 5 dakikalık sunum akışı ve soru-cevap hazırlığı.
+- Grup_19_Envanter_Sunumu.pptx ve .pdf dosyaları altı slayt içerir.
+- SUNUM_NOTLARI.txt dosyasında beş dakikalık konuşmacı notları bulunur.
 
 VERİTABANI KURULUMU (SQL Server 2016 SP1 ve üzeri; doğrulanan sürüm 2025)
 Yeni, boş bir veritabanı kurulacaktır. Mevcut aynı adlı veritabanının üzerine

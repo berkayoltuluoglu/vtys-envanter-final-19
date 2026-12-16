@@ -18,7 +18,8 @@ Atölyedeki malzemeleri katalog, kategori, birim, sahiplik hesabı ve fiziksel k
 - [ER · Düzenlenebilir diagrams.net dosyası](gorseller/ER_duzenlenebilir.drawio)
 - [ER · Tam vektör şema](gorseller/ER_tam_sema.pdf)
 - [Gerçek SQL sonuçları ve doğrulama kayıtları](sonuclar/)
-- [Sunum notları](SUNUM_NOTLARI.txt)
+- [6 slaytlık PowerPoint ve konuşmacı notları](Grup_19_Envanter_Sunumu.pptx) · [PDF](Grup_19_Envanter_Sunumu.pdf)
+- [Beş dakikalık anlatım](SUNUM_NOTLARI.txt)
 - [Ayrıntılı kurulum ve kullanım](README.txt)
 
 ## Çalıştırma

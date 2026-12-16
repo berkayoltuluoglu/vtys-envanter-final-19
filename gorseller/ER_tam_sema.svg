@@ -1,131 +1,412 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2070" height="1810" viewBox="0 0 2070 1810">
-<rect width="2070" height="1810" fill="white"/>
-<defs><marker id="many" markerWidth="15" markerHeight="15" refX="14" refY="7" orient="auto"><path d="M0,7 L14,0 M0,7 L14,7 M0,7 L14,14" stroke="#55728c" fill="none" stroke-width="1.5"/></marker><marker id="one" markerWidth="12" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M3,0 V12 M7,0 V12" stroke="#55728c" fill="none" stroke-width="1.5"/></marker></defs>
-<path d="M1285.0,124.5 C1285.0,124.5 1285.0,436.5 1285.0,436.5" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M500,423.0 C520.0,423.0 520.0,503.5 540,503.5" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M500,713.0 C520.0,713.0 520.0,503.5 540,503.5" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M470,650 C580,540 360,540 380,650" fill="none" stroke="#6d8298" stroke-width="2" marker-end="url(#many)"/>
-<path d="M775.0,503.5 C775.0,503.5 775.0,1146.5 775.0,1146.5" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M980,1070 C1090,960 870,960 890,1070" fill="none" stroke="#6d8298" stroke-width="2" marker-end="url(#many)"/>
-<path d="M2000,650 C2110,540 1890,540 1910,650" fill="none" stroke="#6d8298" stroke-width="2" marker-end="url(#many)"/>
-<path d="M1285.0,436.5 C1285.0,436.5 1285.0,870.0 1285.0,870.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M1010,503.5 C1030.0,503.5 1030.0,870.0 1050,870.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M1560,726.5 C1540.0,726.5 1540.0,870.0 1520,870.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M1010,503.5 C1030.0,503.5 1030.0,1456.5 1050,1456.5" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M1560,1247.0 C1540.0,1247.0 1540.0,1456.5 1520,1456.5" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M1520,436.5 C1540.0,436.5 1540.0,1247.0 1560,1247.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M1795.0,726.5 C1795.0,726.5 1795.0,1247.0 1795.0,1247.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M1520,436.5 C1540.0,436.5 1540.0,1247.0 1560,1247.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M1795.0,726.5 C1795.0,726.5 1795.0,1247.0 1795.0,1247.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M540,503.5 C520.0,503.5 520.0,1173.5 500,1173.5" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#one)"/>
-<text x="510" y="1158.5" font-family="Arial" font-size="21" fill="#38536d">0..1</text>
-<path d="M1050,124.5 C1030.0,124.5 1030.0,138.0 1010,138.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<path d="M500,138.0 C520.0,138.0 520.0,138.0 540,138.0" stroke="#7a91a7" stroke-width="2" fill="none" marker-start="url(#one)" marker-end="url(#many)"/>
-<rect x="30" y="55" width="470" height="166" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M39,55 H491 Q500,55 500,64 V98 H30 V64 Q30,55 39,55" fill="#15364b"/>
-<text x="43" y="84" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">app_users</text>
-<text x="42" y="122" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="42" y="149" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   display_name: nvarchar(255)</text>
-<text x="42" y="176" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   email: nvarchar(255)</text>
-<text x="42" y="203" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   role: nvarchar(30)</text>
-<rect x="1050" y="55" width="470" height="139" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M1059,55 H1511 Q1520,55 1520,64 V98 H1050 V64 Q1050,55 1059,55" fill="#15364b"/>
-<text x="1063" y="84" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">teams</text>
-<text x="1062" y="122" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="1062" y="149" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   name: nvarchar(180)</text>
-<text x="1062" y="176" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   is_active: bit</text>
-<rect x="540" y="55" width="470" height="166" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M549,55 H1001 Q1010,55 1010,64 V98 H540 V64 Q540,55 549,55" fill="#15364b"/>
-<text x="553" y="84" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">team_assignments</text>
-<text x="552" y="122" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="552" y="149" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK team_id: int</text>
-<text x="552" y="176" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK user_id: int</text>
-<text x="552" y="203" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   responsibility: nvarchar(500)</text>
-<rect x="30" y="340" width="470" height="166" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M39,340 H491 Q500,340 500,349 V383 H30 V349 Q30,340 39,340" fill="#15364b"/>
-<text x="43" y="369" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_units</text>
-<text x="42" y="407" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="42" y="434" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   code: nvarchar(40)</text>
-<text x="42" y="461" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   name: nvarchar(100)</text>
-<text x="42" y="488" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   symbol: nvarchar(20)</text>
-<rect x="30" y="630" width="470" height="166" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M39,630 H491 Q500,630 500,639 V673 H30 V639 Q30,630 39,630" fill="#15364b"/>
-<text x="43" y="659" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_categories</text>
-<text x="42" y="697" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="42" y="724" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK parent_id: int ?</text>
-<text x="42" y="751" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   code: nvarchar(80)</text>
-<text x="42" y="778" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   name: nvarchar(150)</text>
-<rect x="540" y="380" width="470" height="247" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M549,380 H1001 Q1010,380 1010,389 V423 H540 V389 Q540,380 549,380" fill="#15364b"/>
-<text x="553" y="409" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_catalog_items</text>
-<text x="552" y="447" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="552" y="474" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   item_code: nvarchar(100)</text>
-<text x="552" y="501" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   name: nvarchar(220)</text>
-<text x="552" y="528" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK category_id: int</text>
-<text x="552" y="555" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK base_unit_id: int</text>
-<text x="552" y="582" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   minimum_stock: decimal(18,3)</text>
-<text x="552" y="609" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   description: nvarchar(500) ?</text>
-<rect x="1050" y="340" width="470" height="193" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M1059,340 H1511 Q1520,340 1520,349 V383 H1050 V349 Q1050,340 1059,340" fill="#15364b"/>
-<text x="1063" y="369" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_accounts</text>
-<text x="1062" y="407" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="1062" y="434" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   code: nvarchar(100)</text>
-<text x="1062" y="461" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   name: nvarchar(180)</text>
-<text x="1062" y="488" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   account_type: nvarchar(20)</text>
-<text x="1062" y="515" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK team_id: int ?</text>
-<rect x="30" y="1050" width="470" height="247" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M39,1050 H491 Q500,1050 500,1059 V1093 H30 V1059 Q30,1050 39,1050" fill="#15364b"/>
-<text x="43" y="1079" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_technical_specs</text>
-<text x="42" y="1117" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK catalog_item_id: int</text>
-<text x="42" y="1144" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   voltage_v: decimal(12,3) ?</text>
-<text x="42" y="1171" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   current_a: decimal(12,3) ?</text>
-<text x="42" y="1198" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   power_w: decimal(12,3) ?</text>
-<text x="42" y="1225" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   mass_g: decimal(12,3) ?</text>
-<text x="42" y="1252" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   resistance_ohm: decimal(15,3) ?</text>
-<text x="42" y="1279" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   capacitance_uf: decimal(15,3) ?</text>
-<rect x="540" y="1050" width="470" height="193" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M549,1050 H1001 Q1010,1050 1010,1059 V1093 H540 V1059 Q540,1050 549,1050" fill="#15364b"/>
-<text x="553" y="1079" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_item_nodes</text>
-<text x="552" y="1117" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="552" y="1144" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   node_code: nvarchar(60)</text>
-<text x="552" y="1171" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK parent_node_id: int ?</text>
-<text x="552" y="1198" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK catalog_item_id: int</text>
-<text x="552" y="1225" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   quantity_per_parent: decimal(18,3)</text>
-<rect x="1050" y="760" width="470" height="220" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M1059,760 H1511 Q1520,760 1520,769 V803 H1050 V769 Q1050,760 1059,760" fill="#15364b"/>
-<text x="1063" y="789" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_stock_balances</text>
-<text x="1062" y="827" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="1062" y="854" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK catalog_item_id: int</text>
-<text x="1062" y="881" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK account_id: int</text>
-<text x="1062" y="908" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK location_id: int</text>
-<text x="1062" y="935" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   quantity: decimal(18,3)</text>
-<text x="1062" y="962" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   reserved_quantity: decimal(18,3)</text>
-<rect x="1560" y="630" width="470" height="193" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M1569,630 H2021 Q2030,630 2030,639 V673 H1560 V639 Q1560,630 1569,630" fill="#15364b"/>
-<text x="1573" y="659" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_locations</text>
-<text x="1572" y="697" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="1572" y="724" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK parent_id: int ?</text>
-<text x="1572" y="751" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   code: nvarchar(100)</text>
-<text x="1572" y="778" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   name: nvarchar(180)</text>
-<text x="1572" y="805" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   barcode: nvarchar(64)</text>
-<rect x="1560" y="1110" width="470" height="274" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M1569,1110 H2021 Q2030,1110 2030,1119 V1153 H1560 V1119 Q1560,1110 1569,1110" fill="#15364b"/>
-<text x="1573" y="1139" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_stock_movements</text>
-<text x="1572" y="1177" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="1572" y="1204" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   document_no: nvarchar(60)</text>
-<text x="1572" y="1231" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   movement_type: nvarchar(30)</text>
-<text x="1572" y="1258" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK source_account_id: int ?</text>
-<text x="1572" y="1285" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK target_account_id: int ?</text>
-<text x="1572" y="1312" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK source_location_id: int ?</text>
-<text x="1572" y="1339" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK target_location_id: int ?</text>
-<text x="1572" y="1366" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   occurred_at: datetime2</text>
-<rect x="1050" y="1360" width="470" height="193" rx="9" fill="#fff" stroke="#6e8499" stroke-width="2"/>
-<path d="M1059,1360 H1511 Q1520,1360 1520,1369 V1403 H1050 V1369 Q1050,1360 1059,1360" fill="#15364b"/>
-<text x="1063" y="1389" fill="white" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">inventory_stock_movement_lines</text>
-<text x="1062" y="1427" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">PK id: int</text>
-<text x="1062" y="1454" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK movement_id: int</text>
-<text x="1062" y="1481" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   line_no: int</text>
-<text x="1062" y="1508" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">FK catalog_item_id: int</text>
-<text x="1062" y="1535" fill="#18334c" font-family="DejaVu Sans Mono,monospace" font-size="18">   quantity: decimal(18,3)</text>
-<text x="30" y="1785" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#38536d">İHA Marmara · Grup 19 · 13 tablo · PK: birincil anahtar / FK: yabancı anahtar / ?: NULL olabilir</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="2240" height="1570" viewBox="0 0 2240 1570">
+<rect x="0" y="0" width="2240" height="1570" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="35" fill="#102D40" font-weight="700" text-anchor="start" x="48" y="59">İHA Marmara   /   Envanter veri modeli</text>
+<text font-family="DejaVu Sans" font-size="21" fill="#435E70" font-weight="400" text-anchor="start" x="49" y="99">13 tablo ve 19 yabancı anahtar   •   Hareket belgesinde kaynak ve hedef için ayrı hesap ve konum bağlantıları bulunur.</text>
+<polyline fill="none" stroke="#C6D4DD" stroke-linejoin="round" stroke-width="1.5" points="48,125 2192,125"/>
+<rect x="95" y="180" width="410" height="216" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="96" y="193" width="6" height="190" fill="#285898" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#285898" font-weight="700" text-anchor="start" x="117" y="217">Üye</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="117" y="246">app_users</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="115,261 489,261"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="112" y="285">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="285">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="285">int</text>
+<rect x="108" y="294" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="112" y="315"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="315">display_name</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="315">nvarchar(255)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="112" y="345"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="345">email</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="345">nvarchar(255)</text>
+<rect x="108" y="354" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="112" y="375"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="375">role</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="375">nvarchar(30)</text>
+<rect x="625" y="180" width="410" height="216" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="626" y="193" width="6" height="190" fill="#285898" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#285898" font-weight="700" text-anchor="start" x="647" y="217">Takım üyeliği</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="647" y="246">team_assignments</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="645,261 1019,261"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="642" y="285">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="285">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="285">int</text>
+<rect x="638" y="294" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="642" y="315">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="315">team_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="315">int</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="642" y="345">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="345">user_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="345">int</text>
+<rect x="638" y="354" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="642" y="375"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="375">responsibility</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="375">nvarchar(500)</text>
+<rect x="1155" y="180" width="410" height="186" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="1156" y="193" width="6" height="160" fill="#285898" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#285898" font-weight="700" text-anchor="start" x="1177" y="217">Takım</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="1177" y="246">teams</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="1175,261 1549,261"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="1172" y="285">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="285">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="285">int</text>
+<rect x="1168" y="294" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="1172" y="315"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="315">name</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="315">nvarchar(180)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="1172" y="345"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="345">is_active</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="345">bit</text>
+<rect x="1685" y="180" width="410" height="246" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="1686" y="193" width="6" height="220" fill="#285898" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#285898" font-weight="700" text-anchor="start" x="1707" y="217">Envanter hesabı</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="1707" y="246">inventory_accounts</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="1705,261 2079,261"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="1702" y="285">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="285">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="285">int</text>
+<rect x="1698" y="294" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="1702" y="315"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="315">code</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="315">nvarchar(100)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="1702" y="345"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="345">name</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="345">nvarchar(180)</text>
+<rect x="1698" y="354" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="1702" y="375"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="375">account_type</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="375">nvarchar(20)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#285898" font-weight="700" text-anchor="start" x="1702" y="405">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="405">team_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="405">int ?</text>
+<rect x="95" y="540" width="410" height="216" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="96" y="553" width="6" height="190" fill="#086E6A" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#086E6A" font-weight="700" text-anchor="start" x="117" y="577">Kategori</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="117" y="606">inventory_categories</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="115,621 489,621"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="645">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="645">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="645">int</text>
+<rect x="108" y="654" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="675">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="675">parent_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="675">int ?</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="705"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="705">code</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="705">nvarchar(80)</text>
+<rect x="108" y="714" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="735"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="735">name</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="735">nvarchar(150)</text>
+<rect x="625" y="540" width="410" height="306" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="626" y="553" width="6" height="280" fill="#086E6A" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#086E6A" font-weight="700" text-anchor="start" x="647" y="577">Malzeme kartı</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="647" y="606">inventory_catalog_items</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="645,621 1019,621"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="645">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="645">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="645">int</text>
+<rect x="638" y="654" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="675"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="675">item_code</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="675">nvarchar(100)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="705"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="705">name</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="705">nvarchar(220)</text>
+<rect x="638" y="714" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="735">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="735">category_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="735">int</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="765">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="765">base_unit_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="765">int</text>
+<rect x="638" y="774" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="795"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="795">minimum_stock</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="795">decimal(18,3)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="825"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="825">description</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="825">nvarchar(500) ?</text>
+<rect x="1155" y="540" width="410" height="276" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="1156" y="553" width="6" height="250" fill="#086E6A" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#086E6A" font-weight="700" text-anchor="start" x="1177" y="577">Stok bakiyesi</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="1177" y="606">inventory_stock_balances</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="1175,621 1549,621"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1172" y="645">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="645">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="645">int</text>
+<rect x="1168" y="654" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1172" y="675">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="675">catalog_item_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="675">int</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1172" y="705">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="705">account_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="705">int</text>
+<rect x="1168" y="714" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1172" y="735">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="735">location_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="735">int</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1172" y="765"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="765">quantity</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="765">decimal(18,3)</text>
+<rect x="1168" y="774" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1172" y="795"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="795">reserved_quantity</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="795">decimal(18,3)</text>
+<rect x="1685" y="540" width="410" height="246" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="1686" y="553" width="6" height="220" fill="#086E6A" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#086E6A" font-weight="700" text-anchor="start" x="1707" y="577">Konum</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="1707" y="606">inventory_locations</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="1705,621 2079,621"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1702" y="645">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="645">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="645">int</text>
+<rect x="1698" y="654" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1702" y="675">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="675">parent_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="675">int ?</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1702" y="705"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="705">code</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="705">nvarchar(100)</text>
+<rect x="1698" y="714" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1702" y="735"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="735">name</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="735">nvarchar(180)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="1702" y="765"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="765">barcode</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="765">nvarchar(64)</text>
+<rect x="95" y="858" width="410" height="216" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="96" y="871" width="6" height="190" fill="#086E6A" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#086E6A" font-weight="700" text-anchor="start" x="117" y="895">Ölçü birimi</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="117" y="924">inventory_units</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="115,939 489,939"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="963">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="963">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="963">int</text>
+<rect x="108" y="972" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="993"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="993">code</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="993">nvarchar(40)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="1023"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="1023">name</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="1023">nvarchar(100)</text>
+<rect x="108" y="1032" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="1053"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="1053">symbol</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="1053">nvarchar(20)</text>
+<rect x="625" y="1080" width="410" height="306" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="626" y="1093" width="6" height="280" fill="#086E6A" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#086E6A" font-weight="700" text-anchor="start" x="647" y="1117">Teknik özellik</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="647" y="1146">inventory_technical_specs</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="645,1161 1019,1161"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="1185">PK/FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="1185">catalog_item_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="1185">int</text>
+<rect x="638" y="1194" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="1215"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="1215">voltage_v</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="1215">decimal(12,3) ?</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="1245"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="1245">current_a</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="1245">decimal(12,3) ?</text>
+<rect x="638" y="1254" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="1275"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="1275">power_w</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="1275">decimal(12,3) ?</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="1305"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="1305">mass_g</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="1305">decimal(12,3) ?</text>
+<rect x="638" y="1314" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="1335"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="1335">resistance_ohm</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="1335">decimal(15,3) ?</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="642" y="1365"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="691" y="1365">capacitance_uf</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1021" y="1365">decimal(15,3) ?</text>
+<rect x="95" y="1176" width="410" height="246" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="96" y="1189" width="6" height="220" fill="#086E6A" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#086E6A" font-weight="700" text-anchor="start" x="117" y="1213">Malzeme ağacı</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="117" y="1242">inventory_item_nodes</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="115,1257 489,1257"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="1281">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="1281">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="1281">int</text>
+<rect x="108" y="1290" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="1311"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="1311">node_code</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="1311">nvarchar(60)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="1341">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="1341">parent_node_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="1341">int ?</text>
+<rect x="108" y="1350" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="1371">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="1371">catalog_item_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="1371">int</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#086E6A" font-weight="700" text-anchor="start" x="112" y="1401"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="161" y="1401">quantity_per_parent</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="491" y="1401">decimal(18,3)</text>
+<rect x="1155" y="1080" width="410" height="246" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="1156" y="1093" width="6" height="220" fill="#95421D" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#95421D" font-weight="700" text-anchor="start" x="1177" y="1117">Hareket satırı</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="1177" y="1146">inventory_stock_movement_lines</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="1175,1161 1549,1161"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1172" y="1185">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="1185">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="1185">int</text>
+<rect x="1168" y="1194" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1172" y="1215">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="1215">movement_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="1215">int</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1172" y="1245"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="1245">line_no</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="1245">int</text>
+<rect x="1168" y="1254" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1172" y="1275">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="1275">catalog_item_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="1275">int</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1172" y="1305"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1221" y="1305">quantity</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="1551" y="1305">decimal(18,3)</text>
+<rect x="1685" y="1080" width="410" height="336" fill="white" rx="12" stroke="#B4C9D2" stroke-width="1.6"/>
+<rect x="1686" y="1093" width="6" height="310" fill="#95421D" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="25" fill="#95421D" font-weight="700" text-anchor="start" x="1707" y="1117">Hareket belgesi</text>
+<text font-family="DejaVu Sans Mono" font-size="16.6" fill="#102D40" font-weight="400" text-anchor="start" x="1707" y="1146">inventory_stock_movements</text>
+<polyline fill="none" stroke="#DDE5EA" stroke-linejoin="round" stroke-width="1.5" points="1705,1161 2079,1161"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1702" y="1185">PK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="1185">id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="1185">int</text>
+<rect x="1698" y="1194" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1702" y="1215"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="1215">document_no</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="1215">nvarchar(60)</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1702" y="1245"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="1245">movement_type</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="1245">nvarchar(30)</text>
+<rect x="1698" y="1254" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1702" y="1275">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="1275">source_account_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="1275">int ?</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1702" y="1305">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="1305">target_account_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="1305">int ?</text>
+<rect x="1698" y="1314" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1702" y="1335">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="1335">source_location_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="1335">int ?</text>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1702" y="1365">FK</text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="1365">target_location_id</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="1365">int ?</text>
+<rect x="1698" y="1374" width="386" height="28" fill="#F2F6F8" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="12.4" fill="#95421D" font-weight="700" text-anchor="start" x="1702" y="1395"></text>
+<text font-family="DejaVu Sans Mono" font-size="16.4" fill="#102D40" font-weight="400" text-anchor="start" x="1751" y="1395">occurred_at</text>
+<text font-family="DejaVu Sans" font-size="14.3" fill="#486175" font-weight="400" text-anchor="end" x="2081" y="1395">datetime2(0)</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="505,292 625,292"/>
+<rect x="518" y="280" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="536" y="298">1</text>
+<rect x="576" y="280" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="594" y="298">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1155,292 1035,292"/>
+<rect x="1106" y="280" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1124" y="298">1</text>
+<rect x="1048" y="280" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1066" y="298">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1565,292 1685,292"/>
+<rect x="1578" y="280" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1596" y="298">0..1</text>
+<rect x="1636" y="280" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1654" y="298">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="505,645 625,645"/>
+<rect x="518" y="633" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="536" y="651">1</text>
+<rect x="576" y="633" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="594" y="651">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="95,594 32,594 32,702 95,702"/>
+<rect x="51.269999999999996" y="566" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="69.27" y="584">0..1</text>
+<rect x="51.269999999999996" y="706" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="69.27" y="724">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="505,966 565,966 565,752 625,752"/>
+<rect x="518" y="954" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="536" y="972">1</text>
+<rect x="576" y="740" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="594" y="758">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="707,846 707,902 593,902 593,1123 47,1123 47,1299 95,1299"/>
+<rect x="689" y="857" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="707" y="875">1</text>
+<rect x="51.269999999999996" y="1303" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="69.27" y="1321">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="505,1238 554,1238 554,1360 505,1360"/>
+<rect x="512.73" y="1210" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="530.73" y="1228">0..1</text>
+<rect x="512.73" y="1364" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="530.73" y="1382">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="887,846 887,1080"/>
+<rect x="869" y="857" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="887" y="875">1</text>
+<rect x="869" y="1045" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="887" y="1063">0..1</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1035,666 1155,666"/>
+<rect x="1048" y="654" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1066" y="672">1</text>
+<rect x="1106" y="654" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1124" y="672">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1685,666 1565,666"/>
+<rect x="1636" y="654" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1654" y="672">1</text>
+<rect x="1578" y="654" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1596" y="672">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1787,426 1787,479 1421,479 1421,540"/>
+<rect x="1769" y="437" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1787" y="455">1</text>
+<rect x="1403" y="505" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1421" y="523">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="2095,602 2143,602 2143,724 2095,724"/>
+<rect x="2102.73" y="574" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="2120.73" y="592">0..1</text>
+<rect x="2102.73" y="728" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="2120.73" y="746">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1808,786 1808,1080"/>
+<rect x="1790" y="797" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1808" y="815">0..1</text>
+<rect x="1790" y="1045" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1808" y="1063">N</text>
+<rect x="1769" y="920" width="78" height="29" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1808" y="940">Kaynak</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1960,786 1960,1080"/>
+<rect x="1942" y="797" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1960" y="815">0..1</text>
+<rect x="1942" y="1045" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1960" y="1063">N</text>
+<rect x="1921" y="920" width="78" height="29" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1960" y="940">Hedef</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="2095,359 2171,359 2171,1190 2095,1190"/>
+<rect x="2102.73" y="331" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="2120.73" y="349">0..1</text>
+<rect x="2102.73" y="1194" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="2120.73" y="1212">N</text>
+<g transform="translate(2171 878) rotate(-90)">
+<rect x="-40" y="-14" width="80" height="28" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="0" y="5">Kaynak</text>
+</g>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="2095,266 2204,266 2204,1300 2095,1300"/>
+<rect x="2102.73" y="238" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="2120.73" y="256">0..1</text>
+<rect x="2102.73" y="1304" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="2120.73" y="1322">N</text>
+<g transform="translate(2204 967) rotate(-90)">
+<rect x="-40" y="-14" width="80" height="28" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="0" y="5">Hedef</text>
+</g>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1035,784 1090,784 1090,960 1360,960 1360,1080"/>
+<rect x="1048" y="772" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1066" y="790">1</text>
+<rect x="1342" y="1045" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1360" y="1063">N</text>
+<polyline fill="none" stroke="#718594" stroke-linejoin="round" stroke-width="2.6" points="1685,1230 1565,1230"/>
+<rect x="1636" y="1218" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1654" y="1236">1</text>
+<rect x="1578" y="1218" width="36" height="24" fill="#F6F8FA" rx="0" stroke="none" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" font-size="16" fill="#102D40" font-weight="700" text-anchor="middle" x="1596" y="1236">N</text>
+<polyline fill="none" stroke="#C6D4DD" stroke-linejoin="round" stroke-width="1.5" points="48,1493 2192,1493"/>
+<text font-family="DejaVu Sans" font-size="19" fill="#102D40" font-weight="700" text-anchor="start" x="48" y="1537">1 = Tek kayıt     •     N = Sıfır veya daha çok kayıt     •     0..1 = En fazla bir kayıt</text>
+<text font-family="DejaVu Sans" font-size="19" fill="#102D40" font-weight="400" text-anchor="end" x="2192" y="1537">PK = Birincil anahtar    •    FK = Yabancı anahtar    •    ? = Boş olabilir</text>
 </svg>
