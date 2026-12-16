@@ -12,10 +12,10 @@ Aynı motor hem kulübün rafında hem takımın dolabında bulunabiliyor. Motor
 Burada iki konumun toplam stokunu görüyoruz. Yirmi motordan ikisi başka bir iş için ayrılmış. Yeni bir iş için kullanabileceğimiz miktar on sekiz. İlk SQL sorgusu farklı raflardaki miktarları topluyor ve ayrılanları düşüyor.
 
 4  /  03    /    Stok transferi    1.35 – 2.25
-Kulübün rafından Sabit Kanat dolabına iki motor aktardım. Kulübün stoğu on beşten on üçe düştü, takımınki beşten yediye çıktı. İki bakiyeyi ve transfer belgesini tek bir transaction içinde kaydediyorum. Aynı belge numarasını tekrar denediğimde işlem geri alındı ve stoklar değişmedi.
+Kulübün rafından Sabit Kanat dolabına iki motor aktardım. Kulübün stoku on beşten on üçe düştü, takımınki beşten yediye çıktı. İki bakiyeyi ve transfer belgesini tek bir transaction içinde kaydediyorum. Aynı belge numarasını tekrar denediğimde işlem geri alındı ve stoklar değişmedi.
 
 5  /  04    /    Canlı gösterim    2.25 – 4.20
-[Uygulamaya geç. S1–S5 sekmelerini sırayla aç ve SQL metinlerini göster.] S1 stoktan ayrılanı düşüyor. S2 adet ve metreyi ayrı topluyor. S3 iki kişilik takımları gösteriyor. S4 iki belgede toplam yedi motorun takıma geçtiğini gösteriyor. S5 eksik malzemeleri buluyor. Son sorguda LEFT JOIN ile stok kaydı olmayan malzemeleri de görüyorum. HAVING ile sadece eşiğin altında kalanları seçiyorum.
+[Haritada Raf A’yı seç. Ardından SQL Raporları menüsünden S1–S5 sekmelerini sırayla aç ve her birinde SQL sorgusunu göster.] Raf A’daki 13 motorun 2’si ayrılmış, 11’ini kullanabiliyorum. S1 stoktan ayrılanı düşüyor. S2 adet ve metreyi ayrı topluyor. S3 iki kişilik takımları gösteriyor. S4 iki belgede toplam yedi motorun takıma geçtiğini gösteriyor. S5 eksik malzemeleri buluyor. Stok kaydı olmayan parçalar da bu listeye giriyor.
 
 6  /  05    /    Sonuç    4.20 – 5.00
 Örnek veride elli direnç ve bir kontrol kartı eksik. Bir malzemenin stok satırı olmasa bile raporda görünüyor. Böylece atölyede neyin hazır olduğunu ve neyin tamamlanması gerektiğini görebiliyorum. [Bağlantılardan iki ara raporu, final raporunu ve GitHub deposunu göster.]

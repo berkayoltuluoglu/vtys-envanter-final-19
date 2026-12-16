@@ -9,6 +9,26 @@ from db import execute, DB_NAME
 
 HERE = Path(__file__).parent
 QUERIES = json.loads((HERE/'sorgular.json').read_text())
+ASSETS = {'/': ('index.html', 'text/html'), '/envanter.css': ('envanter.css', 'text/css'),
+          '/envanter.js': ('envanter.js', 'text/javascript')}
+INVENTORY_SQL = """
+SELECT id, parent_id, code, name FROM dbo.inventory_locations ORDER BY id;
+SELECT i.item_code, i.name, c.name, u.symbol, i.minimum_stock
+FROM dbo.inventory_catalog_items i
+JOIN dbo.inventory_categories c ON c.id=i.category_id
+JOIN dbo.inventory_units u ON u.id=i.base_unit_id
+ORDER BY i.id;
+SELECT * FROM dbo.vw_KullanilabilirStok ORDER BY BakiyeId;
+SELECT m.document_no, m.occurred_at, m.movement_type, i.item_code, i.name,
+       src.name, dst.name, ml.quantity, u.symbol
+FROM dbo.inventory_stock_movements m
+JOIN dbo.inventory_stock_movement_lines ml ON ml.movement_id=m.id
+JOIN dbo.inventory_catalog_items i ON i.id=ml.catalog_item_id
+JOIN dbo.inventory_units u ON u.id=i.base_unit_id
+LEFT JOIN dbo.inventory_locations src ON src.id=m.source_location_id
+LEFT JOIN dbo.inventory_locations dst ON dst.id=m.target_location_id
+ORDER BY m.occurred_at DESC, m.id DESC, ml.line_no;
+"""
 TREE_SQL = """WITH Agac AS (
  SELECT id,parent_node_id,catalog_item_id,quantity_per_parent,0 AS Derinlik,
  CAST('/'+RIGHT('000'+CAST(id AS VARCHAR(10)),3)+'/' AS VARCHAR(1000)) AS Yol
@@ -34,12 +54,18 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url=urlparse(self.path)
         try:
-            if url.path=='/':
-                blob=(HERE/'index.html').read_bytes()
+            if url.path in ASSETS:
+                filename, mime = ASSETS[url.path]
+                blob=(HERE/filename).read_bytes()
                 self.send_response(200)
-                self.send_header('Content-Type','text/html; charset=utf-8')
+                self.send_header('Content-Type',mime+'; charset=utf-8')
+                self.send_header('Cache-Control','no-store')
                 self.send_header('Content-Length',str(len(blob)))
                 self.end_headers(); self.wfile.write(blob)
+            elif url.path=='/api/inventory':
+                result = execute(INVENTORY_SQL)
+                self.send_json({name: data['rows'] for name, data in
+                                zip(('locations','items','stock','ledger'),result,strict=True)})
             elif url.path=='/api/queries': self.send_json(QUERIES)
             elif url.path=='/api/report':
                 qid=parse_qs(url.query).get('id',['S1'])[0]

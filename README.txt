@@ -54,10 +54,13 @@ son durum hazırdır; 09 dosyasını yedekten dönüşten sonra tekrar çalışt
 SHA-256: sql/yedek_sha256.txt. BACKUP CHECKSUM ve RESTORE VERIFYONLY başarılıdır.
 
 SUNUM İÇİN
-S1–S5 raporları, stok görünümü ve malzeme ağacı canlı SQL çalıştırır.
-Transfer: kaynak yuva 1, hedef yuva 5, miktar 1, yeni belge SUNUM-TR-001.
+Haritada Raf A’yı seçin. Fırçasız motor satırında 11 adet kullanılabilir.
+Ctrl + K ile malzeme veya konum arayın. SQL Raporları menüsünden S1–S5
+sorgularını açın. Kritik stok uyarısı doğrudan S5 raporuna gider.
+Bir motoru Raf A’dan Sabit Kanat dolabına aktarmak için Stok transferi
+formuna miktar olarak 1, yeni belge numarası olarak SUNUM-TR-001 girin.
 Başarılı transfer sonrasında sonuçların rapordakinden farklılaşması doğaldır.
-Hata gösterimi: miktar 999; uygulama yetersiz stok mesajı verir, veri korunur.
+Miktar alanına 999 girerek stokları değiştirmeden hata mesajını gösterebilirsiniz.
 
 ÖRNEK VERİLER
 Örnek kişi ve example.org adresleri eğitim verileridir. Canlı kullanıcı,

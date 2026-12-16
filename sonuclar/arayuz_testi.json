@@ -1,6 +1,18 @@
 {
   "connected": true,
-  "reports": 7,
+  "report_rows": {
+    "view": 6,
+    "tree": 9,
+    "S1": 5,
+    "S2": 3,
+    "S3": 2,
+    "S4": 1,
+    "S5": 2
+  },
+  "critical_items": 2,
+  "map_selection": true,
+  "search": true,
   "transfer_insufficient_rejected": true,
-  "console_errors": []
+  "page_errors": [],
+  "transfer_verified_in_isolated_database": true
 }

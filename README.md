@@ -6,7 +6,9 @@ Marmara Üniversitesi BLM3001 Veritabanı Yönetim Sistemleri, 2026–2027 Güz 
 
 Atölyedeki malzemeleri katalog, kategori, birim, sahiplik hesabı ve fiziksel konuma göre izleyen SQL Server projesidir. Malzeme ağacındaki üst başına ihtiyaç miktarı ile depodaki fiziksel stok ayrı tutulur. Ders arayüzü veriye `pymssql` üzerinden doğrudan ve parametreli SQL ile erişir.
 
-![Ders arayüzü](gorseller/arayuz_ozet.png)
+![Atölye haritası ve konum stokları](gorseller/arayuz_ozet.png)
+
+Haritada **Raf A** seçildiğinde 13 motorun 2’sinin ayrıldığı, 11’inin kullanılabilir olduğu görülür. **Ctrl + K** ile malzeme veya konum arayabilirsiniz. **SQL Raporları** menüsü beş sorguyu, **Giriş / Çıkış** menüsü stok hareketlerini gösterir. Kritik stok uyarısı eksik malzemeleri açar.
 
 ## Raporlar ve kaynaklar
 
