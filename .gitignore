@@ -1,0 +1,4 @@
+db.local.json
+*.local.json
+__pycache__/
+.venv/

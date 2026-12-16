@@ -1,0 +1,32 @@
+[
+  {
+    "id": "S1",
+    "title": "Stoğu bulunan malzemelerin toplam ve kullanılabilir miktarı",
+    "purpose": "Pozitif fiziksel stoğu bulunan malzemelerin tüm hesap ve konumlardaki stok, rezervasyon ve kullanılabilir miktarını kendi ölçü birimiyle gösterir. HAVING, toplam fiziksel stoğu sıfır olan grupları eler.",
+    "sql": "SELECT i.item_code AS Kod, i.name AS Malzeme,\n       c.name AS Kategori, u.symbol AS Birim,\n       COUNT(b.id) AS StokYuvasi,\n       COALESCE(SUM(b.quantity),0) AS ToplamStok,\n       COALESCE(SUM(b.reserved_quantity),0) AS Ayrilan,\n       COALESCE(SUM(b.quantity-b.reserved_quantity),0) AS Kullanilabilir\nFROM dbo.inventory_catalog_items AS i\nJOIN dbo.inventory_categories AS c ON c.id=i.category_id\nJOIN dbo.inventory_units AS u ON u.id=i.base_unit_id\nJOIN dbo.inventory_stock_balances AS b ON b.catalog_item_id=i.id\nGROUP BY i.item_code,i.name,c.name,u.symbol\nHAVING SUM(b.quantity)>0\nORDER BY i.item_code;"
+  },
+  {
+    "id": "S2",
+    "title": "Hesap ve birim bazında stok dağılımı",
+    "purpose": "Kulüp ve takım hesaplarındaki malzeme çeşidini, fiziksel miktarı ve kullanılabilir miktarı ölçü birimine göre gruplar. Adet ve metre birbirine eklenmez.",
+    "sql": "SELECT a.code AS Hesap,\n       COALESCE(t.name,N'Kulüp ortak') AS Takim,\n       u.symbol AS Birim,\n       COUNT(DISTINCT i.id) AS MalzemeCesidi,\n       SUM(b.quantity) AS ToplamStok,\n       SUM(b.quantity-b.reserved_quantity) AS Kullanilabilir\nFROM dbo.inventory_accounts AS a\nLEFT JOIN dbo.teams AS t ON t.id=a.team_id\nJOIN dbo.inventory_stock_balances AS b ON b.account_id=a.id\nJOIN dbo.inventory_catalog_items AS i ON i.id=b.catalog_item_id\nJOIN dbo.inventory_units AS u ON u.id=i.base_unit_id\nGROUP BY a.code,t.name,u.symbol\nHAVING SUM(b.quantity)>0\nORDER BY a.code,u.symbol;"
+  },
+  {
+    "id": "S3",
+    "title": "Birden fazla üyesi olan takımlar",
+    "purpose": "Takım, üyelik ara tablosu ve kullanıcı tablosunu birleştirir. En az iki üyesi olan takımların üye sayısını ve yazılım sorumlularını sayar.",
+    "sql": "SELECT t.name AS Takim,\n       COUNT(DISTINCT u.id) AS UyeSayisi,\n       SUM(CASE WHEN ta.responsibility=N'Yazılım'\n                THEN 1 ELSE 0 END) AS YazilimSorumlusu\nFROM dbo.teams AS t\nJOIN dbo.team_assignments AS ta ON ta.team_id=t.id\nJOIN dbo.app_users AS u ON u.id=ta.user_id\nWHERE t.is_active=1\nGROUP BY t.id,t.name\nHAVING COUNT(DISTINCT u.id)>=2\nORDER BY t.name;"
+  },
+  {
+    "id": "S4",
+    "title": "Takımlara yapılan transferlerin malzeme özeti",
+    "purpose": "Transfer başlığı, hareket satırı, katalog, birim ve hedef hesabı birleştirir. Hangi takım hesabına hangi malzemeden kaç birim aktarıldığını ve belge sayısını verir.",
+    "sql": "SELECT a.code AS HedefHesap, i.item_code AS Kod,\n       i.name AS Malzeme, u.symbol AS Birim,\n       COUNT(DISTINCT m.id) AS TransferBelgesi,\n       SUM(ml.quantity) AS AktarilanMiktar\nFROM dbo.inventory_stock_movements AS m\nJOIN dbo.inventory_stock_movement_lines AS ml ON ml.movement_id=m.id\nJOIN dbo.inventory_catalog_items AS i ON i.id=ml.catalog_item_id\nJOIN dbo.inventory_units AS u ON u.id=i.base_unit_id\nJOIN dbo.inventory_accounts AS a ON a.id=m.target_account_id\nWHERE m.movement_type=N'TRANSFER' AND a.account_type=N'TEAM'\nGROUP BY a.code,i.item_code,i.name,u.symbol\nHAVING SUM(ml.quantity)>0\nORDER BY a.code,i.item_code;"
+  },
+  {
+    "id": "S5",
+    "title": "Minimum stok eşiğinin altındaki malzemeler",
+    "purpose": "Stok satırı olmayan malzemeleri sıfır kabul ederek kritik stokları bulur. Kullanılabilir toplam, katalogdaki genel minimum stok eşiğiyle karşılaştırılır; eksik miktar hesaplanır.",
+    "sql": "SELECT i.item_code AS Kod, i.name AS Malzeme,\n       c.name AS Kategori, u.symbol AS Birim,\n       i.minimum_stock AS AltEsik,\n       COALESCE(SUM(b.quantity-b.reserved_quantity),0) AS Kullanilabilir,\n       i.minimum_stock-\n         COALESCE(SUM(b.quantity-b.reserved_quantity),0) AS Eksik\nFROM dbo.inventory_catalog_items AS i\nJOIN dbo.inventory_categories AS c ON c.id=i.category_id\nJOIN dbo.inventory_units AS u ON u.id=i.base_unit_id\nLEFT JOIN dbo.inventory_stock_balances AS b ON b.catalog_item_id=i.id\nWHERE i.minimum_stock>0\nGROUP BY i.item_code,i.name,c.name,u.symbol,i.minimum_stock\nHAVING COALESCE(SUM(b.quantity-b.reserved_quantity),0)<i.minimum_stock\nORDER BY Eksik DESC,i.item_code;"
+  }
+]

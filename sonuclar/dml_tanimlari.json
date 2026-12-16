@@ -1,0 +1,27 @@
+[
+  {
+    "id": "D1",
+    "title": "Geçici ölçü birimi ekleme",
+    "sql": "INSERT dbo.inventory_units(id,code,name,symbol)\nOUTPUT inserted.id,inserted.code,inserted.name\nVALUES(900,N'DEMO_FINAL',N'Final deneme birimi',N'dnm');"
+  },
+  {
+    "id": "D2",
+    "title": "Geçici kategori ekleme",
+    "sql": "INSERT dbo.inventory_categories(id,parent_id,code,name)\nOUTPUT inserted.id,inserted.code,inserted.name\nVALUES(900,1,N'DEMO_FINAL',N'Final deneme kategorisi');"
+  },
+  {
+    "id": "D3",
+    "title": "Birim adını güncelleme",
+    "sql": "UPDATE dbo.inventory_units SET name=N'Güncellenen deneme birimi'\nOUTPUT deleted.name AS EskiAd,inserted.name AS YeniAd\nWHERE id=900 AND code=N'DEMO_FINAL';"
+  },
+  {
+    "id": "D4",
+    "title": "Geçici kategoriyi silme",
+    "sql": "DELETE dbo.inventory_categories\nOUTPUT deleted.id,deleted.code,deleted.name\nWHERE id=900 AND code=N'DEMO_FINAL';"
+  },
+  {
+    "id": "D5",
+    "title": "Geçici ölçü birimini silme",
+    "sql": "DELETE dbo.inventory_units\nOUTPUT deleted.id,deleted.code,deleted.name\nWHERE id=900 AND code=N'DEMO_FINAL';"
+  }
+]

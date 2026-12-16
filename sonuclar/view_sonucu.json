@@ -1,0 +1,86 @@
+{
+  "sql": "SELECT * FROM dbo.vw_KullanilabilirStok ORDER BY BakiyeId;",
+  "results": [
+    {
+      "columns": [
+        "BakiyeId",
+        "Kod",
+        "Malzeme",
+        "Hesap",
+        "Konum",
+        "Birim",
+        "Stok",
+        "Ayrilan",
+        "Kullanilabilir"
+      ],
+      "rows": [
+        [
+          1,
+          "MTR-001",
+          "Fırçasız motor",
+          "KULUP",
+          "RAF-A",
+          "adet",
+          "13.000",
+          "2.000",
+          "11.000"
+        ],
+        [
+          2,
+          "PRV-001",
+          "Pervane",
+          "KULUP",
+          "RAF-A",
+          "adet",
+          "100.000",
+          "10.000",
+          "90.000"
+        ],
+        [
+          3,
+          "ESC-001",
+          "Hız kontrolcü",
+          "KULUP",
+          "RAF-A",
+          "adet",
+          "10.000",
+          "0.000",
+          "10.000"
+        ],
+        [
+          4,
+          "KBL-001",
+          "Silikon kablo",
+          "KULUP",
+          "RAF-B",
+          "m",
+          "30.000",
+          "0.000",
+          "30.000"
+        ],
+        [
+          5,
+          "MTR-001",
+          "Fırçasız motor",
+          "SK",
+          "SK-DOLAP",
+          "adet",
+          "7.000",
+          "0.000",
+          "7.000"
+        ],
+        [
+          6,
+          "KND-1000",
+          "Kondansatör 1000 uF",
+          "KULUP",
+          "RAF-A",
+          "adet",
+          "25.000",
+          "0.000",
+          "25.000"
+        ]
+      ]
+    }
+  ]
+}

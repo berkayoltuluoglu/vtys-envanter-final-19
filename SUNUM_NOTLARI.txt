@@ -1,0 +1,71 @@
+VTYS FİNAL — GRUP 19 / BERKAY KEREM OLTULUOĞLU / 170524010
+
+5 DAKİKALIK SUNUM AKIŞI
+0:00–0:35 — Problem ve amaç
+"Atölyedeki malzemeleri hangi takımın hesabında ve hangi rafta bulunduğuyla
+birlikte takip ediyorum. Malzemenin üst sisteme bağlı olması ile depodaki
+fiziksel stoğunu ayrı modelliyorum."
+
+0:35–1:15 — Şema ve normalizasyon
+ER_01_stok.png ve ER_02_hareket_agac.png dosyalarını aç.
+13 tabloyu saymak yerine katalog–bakiye–hareket başlık/satır ayrımını anlat.
+"Üye ve takım arasında ara tablo var. Birim ve kategori tek yerde tutuluyor.
+quantity_per_parent ihtiyaç, quantity fiziksel stok, reserved_quantity ayrılan
+miktar. Kullanılabilir stok ikisinin farkı."
+
+1:15–2:45 — Beş sorguyu canlı çalıştır
+S1: 20 motor, 2 ayrılmış, 18 kullanılabilir; stoksuz kartlar da listelenir.
+S2: kulüp 148 adet ve 30 metre, Sabit Kanat 7 adet; birimler ayrı gruplanır.
+S3: iki takımda da ikişer üye; üç tablo JOIN, COUNT ve HAVING.
+S4: iki transfer belgesiyle Sabit Kanat'a toplam 7 motor aktarılmıştır.
+S5: 50 direnç ve 1 kontrol kartı eksiktir. LEFT JOIN, COALESCE, HAVING anlat.
+WHERE satırları, HAVING grupları süzer. COUNT(*) ile COUNT(b.id) farkına hazır ol.
+
+2:45–3:35 — Arayüz ve veritabanı bağlantısı
+http://127.0.0.1:8190 üzerinde stok görünümü ve malzeme ağacını göster.
+"Tarayıcı yerel Python HTTP API'sine istek atıyor. pymssql, parametreli T-SQL
+çalıştırıyor. Veriye SQL ile erişiliyor; bu ders arayüzünde ORM yok."
+
+3:35–4:35 — Transaction ve Stored Procedure
+SQL dosyasında usp_StokTransfer yordamını göster.
+Kaynak 1, hedef 5, miktar 1, belge SUNUM-TR-001 ile canlı transfer yap.
+Kaynak 13 -> 12, hedef 7 -> 8; toplam 20, ayrılan miktar 2 korunur.
+999 miktarla hata göster; stoklar değişmez.
+"BEGIN TRANSACTION, iki UPDATE, başlık/satır INSERT, COMMIT var.
+Bir hata olursa CATCH içinde ROLLBACK yapılıyor. Aynı belge ikinci kez
+kullanılırsa bakiye güncellemesinden sonra INSERT hata verir; tümü geri alınır."
+
+4:35–5:00 — Sonuç ve belgeler
+View ile tekrar eden stok JOIN'lerinin tek ad altında toplandığını göster.
+İki ara rapor, final PDF, GitHub bağlantısı ve SQL dosyaları hazır olsun.
+Doğrulama: 13 tablo / 63 kayıt, 0 hareket–bakiye uyuşmazlığı, 9 hata testi.
+
+2 DAKİKALIK SORU-CEVAP HAZIRLIĞI
+S: Neden katalogda stok yok?
+C: Aynı malzeme birden fazla hesap ve konumda bulunabilir; stok üçlüye bağlıdır.
+S: İlişkiler nasıl korunuyor?
+C: PK/FK, UNIQUE, NOT NULL ve CHECK; malzeme ağacında ayrıca döngü tetikleyicisi.
+S: Neden technical_specs ile catalog arasında 1:0..1 var?
+C: Teknik özellik kaydının PK'si aynı zamanda katalog FK'sidir; kartın özelliği
+olmayabilir ama bir kart için ikinci teknik özellik satırı olamaz.
+S: View veri saklar mı?
+C: Bu normal View sorgu tanımını saklar; temel tabloların güncel verisini sunar.
+S: Stored Procedure ile View farkı?
+C: Yordam parametre alır ve bu örnekte veri değiştirir; View SELECT ile okunur.
+S: Stok toplamı neden para değeri değildir?
+C: Miktarlar kendi birimlerinde toplanır; stok maliyeti bu modelde tutulmuyor.
+S: JOIN satırları çoğaltır mı?
+C: İki ayrı 1:N dalını birlikte toplamak miktarı şişirebilir. Bu sorgularda
+üyelik ve stok toplamlarını aynı çoğaltıcı JOIN içinde birleştirmedim.
+S: Sequence neden atlayabilir?
+C: Sequence değerleri transaction geri alınınca geri dönmez; kimlikte boşluk
+normaldir, stok ve belge bütünlüğünü etkilemez.
+S: Asıl web uygulaması ne oldu?
+C: SQLite/JPA kullanan asıl uygulamadan sadeleştirilen ders modelini SQL
+Server'da sürdürdüm. Final arayüzünde yönergeye uygun doğrudan SQL kullandım.
+
+SUNUMDAN ÖNCE
+GitHub bağlantısını oturum kapalı pencerede kontrol et.
+Öğretim görevlisinin verdiği iki ara raporu ve final PDF'yi aç.
+Uygulamanın Bağlı yazdığını kontrol et; sorguları sunumdan önce dene.
+Canlı transfer yeni belge ekler; rapor sayılarının başlangıç anına ait olduğunu söyle.

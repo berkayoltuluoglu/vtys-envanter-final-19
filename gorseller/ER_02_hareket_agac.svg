@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1390" height="1100"><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="42" font-family="Arial" font-size="27" font-weight="bold" fill="#15364b">Hareket belgeleri, malzeme ağacı ve teknik özellikler</text>
+<path d="M230,185 L680,185" fill="none" stroke="#869cb0" stroke-width="3"/>
+<rect x="432.0" y="172.0" width="46" height="26" fill="white"/><text x="455.0" y="192.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#15364b">1:N</text>
+<path d="M820,95 C930,10 540,10 570,95" fill="none" stroke="#7b91a6" stroke-width="3"/>
+<path d="M370,715 C480,630 90,630 120,715" fill="none" stroke="#7b91a6" stroke-width="3"/>
+<path d="M230,185 L230,495" fill="none" stroke="#869cb0" stroke-width="3"/>
+<rect x="207.0" y="327.0" width="46" height="26" fill="white"/><text x="230.0" y="347.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#15364b">1:N</text>
+<path d="M680,495 L230,495" fill="none" stroke="#869cb0" stroke-width="3"/>
+<rect x="432.0" y="482.0" width="46" height="26" fill="white"/><text x="455.0" y="502.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#15364b">1:N</text>
+<path d="M1130,495 L680,495" fill="none" stroke="#869cb0" stroke-width="3"/>
+<rect x="882.0" y="482.0" width="46" height="26" fill="white"/><text x="905.0" y="502.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#15364b">1:N</text>
+<path d="M230,805 L680,495" fill="none" stroke="#869cb0" stroke-width="3"/>
+<rect x="432.0" y="637.0" width="46" height="26" fill="white"/><text x="455.0" y="657.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#15364b">1:N</text>
+<path d="M1130,495 L680,495" fill="none" stroke="#869cb0" stroke-width="3"/>
+<rect x="882.0" y="482.0" width="46" height="26" fill="white"/><text x="905.0" y="502.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#15364b">1:N</text>
+<path d="M230,805 L680,495" fill="none" stroke="#869cb0" stroke-width="3"/>
+<rect x="432.0" y="637.0" width="46" height="26" fill="white"/><text x="455.0" y="657.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#15364b">1:N</text>
+<path d="M230,185 L1130,185" fill="none" stroke="#869cb0" stroke-width="3"/>
+<rect x="657.0" y="172.0" width="46" height="26" fill="white"/><text x="680.0" y="192.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#15364b">1:0..1</text>
+<rect x="40" y="90" width="390" height="190" rx="10" fill="#f3f7fa" stroke="#15364b" stroke-width="3"/>
+<text x="56" y="125" font-family="Arial" font-weight="bold" font-size="25" fill="#15364b">catalog items</text>
+<text x="56" y="166" font-family="Arial" font-size="23" fill="#35546a">id</text>
+<text x="56" y="193" font-family="Arial" font-size="23" fill="#35546a">base_unit_id</text>
+<text x="56" y="220" font-family="Arial" font-size="23" fill="#35546a">category_id</text>
+<rect x="490" y="90" width="390" height="190" rx="10" fill="#f3f7fa" stroke="#15364b" stroke-width="3"/>
+<text x="506" y="125" font-family="Arial" font-weight="bold" font-size="25" fill="#15364b">item nodes</text>
+<text x="506" y="166" font-family="Arial" font-size="23" fill="#35546a">id</text>
+<text x="506" y="193" font-family="Arial" font-size="23" fill="#35546a">catalog_item_id</text>
+<text x="506" y="220" font-family="Arial" font-size="23" fill="#35546a">parent_node_id</text>
+<rect x="940" y="90" width="390" height="190" rx="10" fill="#f3f7fa" stroke="#15364b" stroke-width="3"/>
+<text x="956" y="125" font-family="Arial" font-weight="bold" font-size="25" fill="#15364b">technical specs</text>
+<text x="956" y="166" font-family="Arial" font-size="23" fill="#35546a">catalog_item_id</text>
+<text x="956" y="193" font-family="Arial" font-size="23" fill="#35546a">catalog_item_id</text>
+<rect x="40" y="400" width="390" height="190" rx="10" fill="#f3f7fa" stroke="#15364b" stroke-width="3"/>
+<text x="56" y="435" font-family="Arial" font-weight="bold" font-size="25" fill="#15364b">stock movement lines</text>
+<text x="56" y="476" font-family="Arial" font-size="23" fill="#35546a">id</text>
+<text x="56" y="503" font-family="Arial" font-size="23" fill="#35546a">catalog_item_id</text>
+<text x="56" y="530" font-family="Arial" font-size="23" fill="#35546a">movement_id</text>
+<rect x="490" y="400" width="390" height="190" rx="10" fill="#f3f7fa" stroke="#15364b" stroke-width="3"/>
+<text x="506" y="435" font-family="Arial" font-weight="bold" font-size="25" fill="#15364b">stock movements</text>
+<text x="506" y="476" font-family="Arial" font-size="23" fill="#35546a">id</text>
+<text x="506" y="503" font-family="Arial" font-size="23" fill="#35546a">source_account_id</text>
+<text x="506" y="530" font-family="Arial" font-size="23" fill="#35546a">source_location_id</text>
+<text x="506" y="557" font-family="Arial" font-size="23" fill="#35546a">target_account_id</text>
+<rect x="940" y="400" width="390" height="190" rx="10" fill="#f3f7fa" stroke="#15364b" stroke-width="3"/>
+<text x="956" y="435" font-family="Arial" font-weight="bold" font-size="25" fill="#15364b">accounts</text>
+<text x="956" y="476" font-family="Arial" font-size="23" fill="#35546a">id</text>
+<text x="956" y="503" font-family="Arial" font-size="23" fill="#35546a">team_id</text>
+<rect x="40" y="710" width="390" height="190" rx="10" fill="#f3f7fa" stroke="#15364b" stroke-width="3"/>
+<text x="56" y="745" font-family="Arial" font-weight="bold" font-size="25" fill="#15364b">locations</text>
+<text x="56" y="786" font-family="Arial" font-size="23" fill="#35546a">id</text>
+<text x="56" y="813" font-family="Arial" font-size="23" fill="#35546a">parent_id</text>
+<text x="40" y="1070" font-family="Arial" font-size="21" fill="#38536d">inventory_ öneki kutularda kısaltılmıştır. Tam adlar, tüm sütunlar ve FK uçları ER_tam_sema.svg / .drawio ekindedir.</text></svg>

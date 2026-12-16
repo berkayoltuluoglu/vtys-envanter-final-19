@@ -1,0 +1,56 @@
+[
+  {
+    "test": "Yetersiz stok",
+    "error": 51008,
+    "unchanged": true,
+    "passed": true
+  },
+  {
+    "test": "Yinelenen belge: bakiye güncellendikten sonra ROLLBACK",
+    "error": 2627,
+    "unchanged": true,
+    "passed": true
+  },
+  {
+    "test": "Negatif miktar",
+    "error": 51001,
+    "unchanged": true,
+    "passed": true
+  },
+  {
+    "test": "Adet biriminde kesir",
+    "error": 51007,
+    "unchanged": true,
+    "passed": true
+  },
+  {
+    "test": "Farklı malzemeler",
+    "error": 51006,
+    "unchanged": true,
+    "passed": true
+  },
+  {
+    "test": "Olmayan stok yuvası",
+    "error": 51005,
+    "unchanged": true,
+    "passed": true
+  },
+  {
+    "test": "Aynı kaynak ve hedef",
+    "error": 51002,
+    "unchanged": true,
+    "passed": true
+  },
+  {
+    "test": "Boş belge numarası",
+    "error": 51003,
+    "unchanged": true,
+    "passed": true
+  },
+  {
+    "test": "NULL miktar",
+    "error": 51001,
+    "unchanged": true,
+    "passed": true
+  }
+]

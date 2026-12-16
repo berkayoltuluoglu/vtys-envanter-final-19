@@ -1,0 +1,15 @@
+{
+  "app_users": 3,
+  "inventory_accounts": 2,
+  "inventory_catalog_items": 10,
+  "inventory_categories": 3,
+  "inventory_item_nodes": 9,
+  "inventory_locations": 4,
+  "inventory_stock_balances": 6,
+  "inventory_stock_movement_lines": 7,
+  "inventory_stock_movements": 5,
+  "inventory_technical_specs": 5,
+  "inventory_units": 3,
+  "team_assignments": 4,
+  "teams": 2
+}

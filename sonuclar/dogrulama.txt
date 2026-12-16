@@ -1,0 +1,10 @@
+SQL Server 2025 / 17.0.5005.3
+13 tablo / 63 kayıt
+5 ileri SELECT sorgusu çalıştı
+5 DML işlemi çalıştı
+View ve Stored Procedure çalıştı
+2 adet motor transferi: 15/5 -> 13/7; toplam 20 korundu
+9 başarısız işlem testi: hata kodu ve veri korunması doğrulandı
+Stok hareket/bakiye mutabakatı: 0 uyuşmazlık
+DBCC CHECKDB: başarılı
+BACKUP CHECKSUM / RESTORE VERIFYONLY: başarılı

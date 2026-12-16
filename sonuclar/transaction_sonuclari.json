@@ -1,0 +1,252 @@
+[
+  {
+    "title": "Önce",
+    "sql": "SELECT BakiyeId,Kod,Hesap,Stok,Ayrilan,Kullanilabilir FROM dbo.vw_KullanilabilirStok WHERE BakiyeId IN(1,5) ORDER BY BakiyeId;",
+    "results": [
+      {
+        "columns": [
+          "BakiyeId",
+          "Kod",
+          "Hesap",
+          "Stok",
+          "Ayrilan",
+          "Kullanilabilir"
+        ],
+        "rows": [
+          [
+            1,
+            "MTR-001",
+            "KULUP",
+            "15.000",
+            "2.000",
+            "13.000"
+          ],
+          [
+            5,
+            "MTR-001",
+            "SK",
+            "5.000",
+            "0.000",
+            "5.000"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Başarılı transfer",
+    "sql": "EXEC dbo.usp_StokTransfer 1,5,2,N'FINAL-TR-001';",
+    "results": [
+      {
+        "columns": [
+          "BelgeNo",
+          "Aktarilan",
+          "Sonuc"
+        ],
+        "rows": [
+          [
+            "FINAL-TR-001",
+            "2.000",
+            "COMMIT"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Sonra",
+    "sql": "SELECT BakiyeId,Kod,Hesap,Stok,Ayrilan,Kullanilabilir FROM dbo.vw_KullanilabilirStok WHERE BakiyeId IN(1,5) ORDER BY BakiyeId;",
+    "results": [
+      {
+        "columns": [
+          "BakiyeId",
+          "Kod",
+          "Hesap",
+          "Stok",
+          "Ayrilan",
+          "Kullanilabilir"
+        ],
+        "rows": [
+          [
+            1,
+            "MTR-001",
+            "KULUP",
+            "13.000",
+            "2.000",
+            "11.000"
+          ],
+          [
+            5,
+            "MTR-001",
+            "SK",
+            "7.000",
+            "0.000",
+            "7.000"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Yetersiz stok",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 5, 999, N'FINAL-HATA-001';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            51008,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Yinelenen belge: bakiye güncellendikten sonra ROLLBACK",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 5, 1, N'FINAL-TR-001';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            2627,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Negatif miktar",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 5, -1, N'FINAL-HATA-003';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            51001,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Adet biriminde kesir",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 5, 1.5, N'FINAL-HATA-004';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            51007,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Farklı malzemeler",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 2, 1, N'FINAL-HATA-005';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            51006,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Olmayan stok yuvası",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 9999, 1, N'FINAL-HATA-006';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            51005,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Aynı kaynak ve hedef",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 1, 1, N'FINAL-HATA-007';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            51002,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Boş belge numarası",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 5, 1, N'';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            51003,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "NULL miktar",
+    "sql": "EXEC dbo.usp_StokTransfer 1, 5, NULL, N'FINAL-HATA-009';",
+    "results": [
+      {
+        "columns": [
+          "HataNo",
+          "VeriKorundu"
+        ],
+        "rows": [
+          [
+            51001,
+            true
+          ]
+        ]
+      }
+    ]
+  }
+]
